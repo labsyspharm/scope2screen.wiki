@@ -6,7 +6,7 @@ The extension offers (A) Channel & color selection for multi-channel rendering. 
 The code is available here:
 + Scope2Screen: https://github.com/labsyspharm/scope2screen
 
-This branch integrates our standalone WIP branch for 'minerva_anaysis' that implements and customizes lens tooling as an OpenSeaDragon pluging.
+Scope2Screen implements and customizes a lens tooling that we developed as 'OpenSeaDragon pluging'.
 
 + Lensing github: https://github.com/jessupjs/lensing
 + Lensing npm: https://www.npmjs.com/package/lensing
