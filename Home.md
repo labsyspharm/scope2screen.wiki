@@ -19,7 +19,7 @@ Download latest [release](https://github.com/labsyspharm/scope2screen/releases) 
 Open the browser and navigate to: http://mts-lsp-l06208:8000/
 
 ### For Developers
-1. Clone locally from Github: `git clone -b scope2screen git@github.com:labsyspharm/scope2screen.git`
+1. Clone locally from Github: `git clone git@github.com:labsyspharm/scope2screen.git`
 2. Run from [readme.md](https://github.com/labsyspharm/scope2screen) (no new env updates)
 
 ## Functionality
